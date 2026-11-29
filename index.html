@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luis L Salazar Jr | Portfolio</title>
     <link rel="stylesheet" href="stylesheet.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
 </head>
 <body>
@@ -14,15 +14,14 @@
     <header class="header">
         <a href="#home" class="logo">Portfolio</a>
 
-        <!-- Mobile Menu Icon -->
-        <i class='bx bx-menu' id="menu-icon"></i>
+        <i class="bx bx-menu" id="menu-icon" aria-label="Toggle Menu"></i>
 
         <nav class="navbar">
-            <a href="#home" style="--i:1" class="active">Home</a>
-            <a href="#about" style="--i:2">About</a>
-            <a href="#skills" style="--i:3">Skill</a>
-            <a href="#portfolio" style="--i:4">Portfolio</a>
-            <a href="#contact" style="--i:5">Contact</a>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skill</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
@@ -32,25 +31,24 @@
             <h3>Hello, It's Me</h3>
             <h1>Luis L Salazar Jr</h1>
             <h3>And I'm a <span class="text"></span></h3>
-            <p>I'm a Web Designer with extensive experience of over 3 years.
-                <br>My expertise includes website design, responsive frontend development, UI/UX design, and more.</p>
-            
+            <p>
+                I'm a Web Designer with extensive experience of over 3 years.
+                My expertise includes website design, responsive frontend development, UI/UX design, and more.
+            </p>
+
             <div class="home-sci">
-                <a href="#" style="--i:7"><i class='bx bxl-facebook'></i></a>
-                <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
-                <a href="tel:09355853119" title="Call or WhatsApp: 09355853119" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
-                <a href="#" style="--i:10"><i class='bx bxl-tiktok'></i></a>
+                <a href="#" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="tel:09355853119" title="Call or WhatsApp: 09355853119" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+                <a href="#" aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
             </div>
+
             <a href="#about" class="btn-box">More About Me</a>
         </div>
 
-        <!-- Portrait Image Container -->
         <div class="home-img">
             <div class="glowing-circle">
-                <span></span>
-                <span></span>
                 <div class="image">
-                    <!-- Replace 'portrait.jpg' with your actual image path -->
                     <img src="portrait.jpg" alt="Luis L Salazar Jr">
                 </div>
             </div>
@@ -77,22 +75,22 @@
         <h2 class="heading">My <span>Skills</span></h2>
         <div class="skills-container">
             <div class="skill-box">
-                <i class='bx bxl-html5'></i>
+                <i class="bx bxl-html5"></i>
                 <h3>HTML5 &amp; CSS3</h3>
                 <p>Semantic markup, responsive layouts with Flexbox and Grid, and smooth CSS animations.</p>
             </div>
             <div class="skill-box">
-                <i class='bx bxl-javascript'></i>
+                <i class="bx bxl-javascript"></i>
                 <h3>JavaScript</h3>
                 <p>Interactive UI components, DOM manipulation, dynamic content loading, and modern ES6+ features.</p>
             </div>
             <div class="skill-box">
-                <i class='bx bxs-paint'></i>
+                <i class="bx bxs-paint"></i>
                 <h3>UI / UX Design</h3>
                 <p>Wireframing, prototyping, typography, color theory, and intuitive user journeys in Figma.</p>
             </div>
             <div class="skill-box">
-                <i class='bx bx-mobile-alt'></i>
+                <i class="bx bx-mobile-alt"></i>
                 <h3>Responsive Web Design</h3>
                 <p>Mobile-first development ensuring fast load times and consistent layouts across all screen sizes.</p>
             </div>
@@ -104,27 +102,19 @@
         <h2 class="heading">Latest <span>Projects</span></h2>
         <div class="portfolio-container">
             <div class="portfolio-box">
-                <div class="portfolio-layer">
-                    <h4>E-Commerce Storefront</h4>
-                    <p>A modern, responsive online store interface featuring product filtering, interactive cart previews, and streamlined checkout.</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
+                <h4>E-Commerce Storefront</h4>
+                <p>A modern, responsive online store interface featuring product filtering, interactive cart previews, and streamlined checkout.</p>
+                <a href="#contact">View Details <i class="bx bx-link-external"></i></a>
             </div>
-
             <div class="portfolio-box">
-                <div class="portfolio-layer">
-                    <h4>Corporate Agency Website</h4>
-                    <p>A clean, high-converting business landing page built with custom animations, service showcases, and lead-capture forms.</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
+                <h4>Corporate Agency Website</h4>
+                <p>A clean, high-converting business landing page built with custom animations, service showcases, and lead-capture forms.</p>
+                <a href="#contact">View Details <i class="bx bx-link-external"></i></a>
             </div>
-
             <div class="portfolio-box">
-                <div class="portfolio-layer">
-                    <h4>Personal Brand &amp; Blog</h4>
-                    <p>A fast-loading minimalist portfolio and content platform designed for readability, SEO, and mobile accessibility.</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
+                <h4>Personal Brand &amp; Blog</h4>
+                <p>A fast-loading minimalist portfolio and content platform designed for readability, SEO, and mobile accessibility.</p>
+                <a href="#contact">View Details <i class="bx bx-link-external"></i></a>
             </div>
         </div>
     </section>
@@ -135,19 +125,19 @@
             <h2>Contact <span>Me</span></h2>
             <h4>Let's Work Together</h4>
             <p>Have a project in mind or looking for a dedicated web designer? Reach out directly via phone, WhatsApp, or the form below.</p>
-            <div class="contact-list">
-                <li><i class='bx bxs-phone'></i> <a href="tel:09355853119">09355853119</a></li>
-                <li><i class='bx bxs-send'></i> luiszaralas@gmail.com</li>
-            </div>
+            <ul class="contact-list">
+                <li><i class="bx bxs-phone"></i> <a href="tel:09355853119">09355853119</a></li>
+                <li><i class="bx bxs-send"></i> <a href="mailto:luiszaralas@gmail.com">luiszaralas@gmail.com</a></li>
+            </ul>
         </div>
 
         <div class="contact-form">
-            <form action="#">
+            <form id="contact-form">
                 <input type="text" placeholder="Enter Your Name" required>
                 <input type="email" placeholder="Enter Your Email" required>
                 <input type="text" placeholder="Enter Your Subject">
-                <textarea cols="40" rows="10" placeholder="Enter Your Message" required></textarea>
-                <input type="submit" value="Send Message" class="send">
+                <textarea rows="6" placeholder="Enter Your Message" required></textarea>
+                <button type="submit" class="btn-box send">Send Message</button>
             </form>
         </div>
     </section>
